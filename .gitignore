@@ -1,0 +1,30 @@
+# PlatformIO / VS Code
+.pio/
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Autodesk Inventor: backups, travas e bibliotecas padrão do pack-and-go
+cad/**/OldVersions/
+cad/**/*.lck
+cad/**/*.bak
+cad/**/Design Data/
+cad/**/Templates/
+cad/**/packngo.log
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# CAD compactado (o conteúdo está extraído em cad/)
+prototipo_completo.rar
+
+# Relatório técnico (entregue separadamente)
+docs/Relatorio_Tecnico_SEM0544*.pdf
