@@ -131,6 +131,13 @@ Cada ensaio grava os resultados em `interface/resultados/` (`estatisticas.csv` e
 
 ## Projeto mecânico (CAD)
 
+<p align="center">
+  <img src="docs/img/cad_externa.png" height="300" alt="Perspectiva externa, com cotas em milímetros">
+  <img src="docs/img/cad_interna.png" height="300" alt="Perspectiva interna">
+  <img src="docs/img/cad_engrenagem.png" height="300" alt="Detalhe da transmissão por engrenagens">
+</p>
+<p align="center"><em>Perspectiva externa com cotas em milímetros, perspectiva interna e detalhe da transmissão por engrenagens.</em></p>
+
 A pasta `cad/` contém a montagem da junta no Autodesk Inventor (`Montagem1_V1.iam`, projeto `Montagem1_V1.ipj`) e as peças: suporte do braço, antebraço, caixa e suporte do servo, engrenagens, mancal e célula de carga. Abra o arquivo `.ipj` antes da montagem para que o Inventor encontre as peças.
 
 O torque foi dimensionado para um antebraço de 3 kg com centro de massa a 0,20 m (cerca de 5,9 N·m); o servo com a redução 2:1 fornece cerca de 7,85 N·m.
